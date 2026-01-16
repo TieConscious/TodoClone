@@ -1,0 +1,22 @@
+# Node / Electron
+node_modules/
+dist/
+dist-electron/
+out/
+release/
+
+# Env / OS
+.env
+.env.*
+.DS_Store
+Thumbs.db
+
+# Logs
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Editor
+.idea/
+.vscode/
